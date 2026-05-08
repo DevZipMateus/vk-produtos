@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VK Produtos Químicos</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Distribuidora de produtos de limpeza doméstica e industrial. Agilidade, confiança e excelência para Ariquemes e região.">
+    <meta name="keywords" content="produtos químicos, limpeza doméstica, linha industrial, saneantes, domissanitários, Ariquemes">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="VK Produtos Químicos">
+    <meta property="og:description" content="Distribuidora de produtos de limpeza doméstica e industrial. Agilidade, confiança e excelência para Ariquemes e região.">
+    <meta property="og:image" content="./logo.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.vkprodutosquimicos.com.br">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./logo.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (via CDN para manter projeto limpo e rápido) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#002855', // Azul Marinho
+                            light: '#003F88',
+                            dark: '#001833',
+                            foreground: '#ffffff'
+                        },
+                        accent: {
+                            DEFAULT: '#22c55e', // Verde Folha
+                            light: '#4ade80',
+                            dark: '#16a34a',
+                            foreground: '#ffffff'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- AOS CSS for Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+    <div id="root"></div>
+    
+    <!-- Rodapé MonteSite - Atualização Automática -->
+    <div id="montesite-footer-badge"></div>
+    <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+
+    <!-- Header Fixo -->
+    <header class="fixed top-0 w-full bg-white/85 backdrop-blur-md shadow-sm border-b border-gray-100/50 z-50 h-20 transition-all duration-300">
+        <div class="container mx-auto px-6 h-full flex justify-between items-center">
+            <a href="#" class="flex items-center h-full py-2 transform hover:scale-105 transition-transform">
+                <!-- Fallback texto se imagem não carregar, ou a logo -->
+                <img src="./logo.png" alt="Logo VK Produtos Químicos" class="h-12 w-auto object-contain" onerror="this.outerHTML='<span class=\'text-2xl font-bold text-primary\'>VK Produtos Químicos</span>'">
+            </a>
+            
+            <nav class="hidden md:flex gap-8">
+                <a href="#sobre" class="text-primary hover:text-accent font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary rounded px-2 py-1">Sobre Nós</a>
+                <a href="#produtos" class="text-primary hover:text-accent font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary rounded px-2 py-1">Produtos</a>
+                <a href="#contato" class="text-primary hover:text-accent font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary rounded px-2 py-1">Contato</a>
+            </nav>
+
+            <a href="https://wa.me/5569999393504" target="_blank" rel="noopener noreferrer" class="hidden md:flex items-center gap-2 bg-primary text-white px-6 py-2 rounded-full font-medium transition-all duration-300 hover:bg-primary-light hover:shadow-[0_0_15px_rgba(0,40,85,0.4)] transform hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+                Fale Conosco
+            </a>
+        </div>
+    </header>
+
+    <!-- Prevenção de sobreposição do header -->
+    <main class="pt-20">
+        
+        <!-- Hero Section -->
+        <section class="relative bg-primary text-white py-24 lg:py-36 overflow-hidden">
+            <div class="absolute inset-0 opacity-40 bg-[url('./hero-bg-novo.png')] bg-cover bg-center bg-fixed" aria-hidden="true"></div>
+            
+            <div class="container mx-auto px-6 relative z-10 flex flex-col items-center text-center">
+                <h1 class="text-5xl lg:text-7xl font-extrabold mb-6 tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-white via-blue-100 to-accent drop-shadow-lg" data-aos="zoom-out" data-aos-duration="1000">VK Produtos Químicos</h1>
+                <h2 class="text-xl lg:text-2xl font-light max-w-3xl mb-12 text-blue-50 drop-shadow-md" data-aos="fade-up" data-aos-delay="200">Soluções de excelência em saneantes, domissanitários e produtos industriais, garantindo confiança e agilidade para você e sua empresa.</h2>
+                
+                <div class="flex flex-col sm:flex-row gap-6" data-aos="fade-up" data-aos-delay="400">
+                    <a href="#produtos" class="bg-accent hover:bg-accent-light text-white px-8 py-4 rounded-full font-bold transition-all duration-300 transform hover:-translate-y-1 shadow-[0_0_20px_rgba(34,197,94,0.4)] hover:shadow-[0_0_30px_rgba(34,197,94,0.6)] focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-primary">
+                        Ver Nossos Produtos
+                    </a>
+                    <a href="https://wa.me/5569999393504" target="_blank" rel="noopener noreferrer" class="backdrop-blur-md bg-white/10 text-white border border-white/30 hover:bg-white hover:text-primary hover:border-white px-8 py-4 rounded-full font-bold transition-all duration-300 transform hover:-translate-y-1 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-primary">
+                        Fazer um Pedido
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre Nós Section -->
+        <section id="sobre" class="relative py-20 bg-gray-50 bg-[url('./sobre-bg.png')] bg-cover bg-center bg-fixed">
+            <div class="absolute inset-0 bg-white/85 backdrop-blur-[2px]" aria-hidden="true"></div>
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="text-center mb-16" data-aos="fade-down">
+                    <h2 class="text-3xl lg:text-4xl font-bold text-primary mb-4">Sobre a Empresa</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">Conheça a história e os valores que movem a KR Distribuidora, responsável pela VK Produtos Químicos.</p>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-12 items-center mb-16">
+                    <div class="bg-white/70 backdrop-blur-md p-8 md:p-10 rounded-3xl shadow-xl border border-white/60 hover:shadow-2xl transition-all duration-300" data-aos="fade-right">
+                        <h3 class="text-3xl font-bold text-primary mb-4 flex items-center gap-3"><i data-lucide="book-open" class="text-accent w-8 h-8"></i> Nossa História</h3>
+                        <p class="text-gray-700 leading-relaxed mb-6 text-lg">
+                            A KR DISTRIBUIDORA nasceu com o propósito de oferecer produtos de qualidade com preços acessíveis, atendendo às necessidades de clientes que buscavam confiança e praticidade no dia a dia. Desde o início, a empresa foi construída com dedicação, responsabilidade e foco no bom atendimento, começando de forma simples e conquistando espaço através da confiança dos clientes e parceiros.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed text-lg">
+                            Seguimos em constante evolução, buscando crescimento e inovação, sem abrir mão dos valores que nos trouxeram até aqui. Nosso compromisso é continuar oferecendo as melhores soluções para nossos clientes, construindo relações duradouras e de confiança.
+                        </p>
+                    </div>
+                    <div class="bg-white/70 backdrop-blur-md p-8 md:p-10 rounded-3xl shadow-xl border border-white/60 hover:shadow-2xl transition-all duration-300" data-aos="fade-left">
+                        <h3 class="text-3xl font-bold text-primary mb-4 flex items-center gap-3"><i data-lucide="globe" class="text-accent w-8 h-8"></i> Mercado de Atuação</h3>
+                        <p class="text-gray-700 leading-relaxed mb-6 text-lg">
+                            Atuamos no segmento de saneantes, domissanitários e produtos industriais, oferecendo soluções essenciais para limpeza, higienização e manutenção de ambientes.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed text-lg">
+                            Atendemos tanto consumidores finais quanto empresas, com foco em qualidade, variedade e preços competitivos. Em um mercado que exige responsabilidade e eficiência, buscamos nos destacar pela agilidade no atendimento e pela confiança construída.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8 relative z-10">
+                    <div class="bg-white/80 backdrop-blur-md p-8 rounded-3xl shadow-lg border border-white/60 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-14 h-14 bg-gradient-to-br from-primary/10 to-primary/5 rounded-2xl flex items-center justify-center text-primary mb-6 shadow-inner">
+                            <i data-lucide="eye" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-3">Visão</h3>
+                        <p class="text-gray-600 leading-relaxed">Ser referência no mercado de distribuição, reconhecida pela qualidade, eficiência na entrega e compromisso com a satisfação dos clientes.</p>
+                    </div>
+                    <div class="bg-white/80 backdrop-blur-md p-8 rounded-3xl shadow-lg border border-white/60 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-14 h-14 bg-gradient-to-br from-primary/10 to-primary/5 rounded-2xl flex items-center justify-center text-primary mb-6 shadow-inner">
+                            <i data-lucide="target" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-3">Missão</h3>
+                        <p class="text-gray-600 leading-relaxed">Oferecer produtos de qualidade com preços competitivos, garantindo agilidade, confiança e excelência no atendimento para nossos clientes.</p>
+                    </div>
+                    <div class="bg-white/80 backdrop-blur-md p-8 rounded-3xl shadow-lg border border-white/60 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="300">
+                        <div class="w-14 h-14 bg-gradient-to-br from-primary/10 to-primary/5 rounded-2xl flex items-center justify-center text-primary mb-6 shadow-inner">
+                            <i data-lucide="heart" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-3">Valores</h3>
+                        <ul class="text-gray-600 space-y-3">
+                            <li class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-accent"></div><strong class="text-gray-800 font-semibold">Qualidade:</strong> Produtos garantidos.</li>
+                            <li class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-accent"></div><strong class="text-gray-800 font-semibold">Ética:</strong> Transparência total.</li>
+                            <li class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-accent"></div><strong class="text-gray-800 font-semibold">Agilidade:</strong> Entregas rápidas.</li>
+                            <li class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-accent"></div><strong class="text-gray-800 font-semibold">Parceria:</strong> Foco no cliente.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Produtos Section -->
+        <section id="produtos" class="relative py-20 bg-white bg-[url('./produtos-bg.png')] bg-cover bg-center bg-fixed">
+            <div class="absolute inset-0 bg-white/85 backdrop-blur-[2px]" aria-hidden="true"></div>
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl lg:text-4xl font-bold text-primary mb-4">Nossos Produtos</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">Soluções completas e eficazes para limpeza doméstica e industrial.</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-12">
+                    <!-- Linha Doméstica -->
+                    <div class="border border-gray-200 rounded-2xl overflow-hidden hover:shadow-lg transition-shadow bg-gray-50/50" data-aos="flip-left">
+                        <div class="bg-primary p-6 text-white flex items-center gap-4">
+                            <i data-lucide="home" class="w-8 h-8 text-accent"></i>
+                            <h3 class="text-2xl font-semibold">Linha de Limpeza Doméstica</h3>
+                        </div>
+                        <div class="p-8 bg-white/60 backdrop-blur-sm">
+                            <div class="flex flex-wrap gap-3">
+                                <span class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium text-gray-700 border border-gray-100 hover:border-accent hover:text-accent transition-colors cursor-default">
+                                    <i data-lucide="sparkles" class="w-4 h-4 text-accent"></i> Detergentes
+                                </span>
+                                <span class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium text-gray-700 border border-gray-100 hover:border-accent hover:text-accent transition-colors cursor-default">
+                                    <i data-lucide="droplets" class="w-4 h-4 text-accent"></i> Amaciantes
+                                </span>
+                                <span class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium text-gray-700 border border-gray-100 hover:border-accent hover:text-accent transition-colors cursor-default">
+                                    <i data-lucide="wind" class="w-4 h-4 text-accent"></i> Limpadores perfumados líquidos e em gel
+                                </span>
+                                <span class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium text-gray-700 border border-gray-100 hover:border-accent hover:text-accent transition-colors cursor-default">
+                                    <i data-lucide="droplet" class="w-4 h-4 text-accent"></i> Água sanitária
+                                </span>
+                                <span class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium text-gray-700 border border-gray-100 hover:border-accent hover:text-accent transition-colors cursor-default">
+                                    <i data-lucide="flask-conical" class="w-4 h-4 text-accent"></i> Cloro ativo multiuso
+                                </span>
+                                <span class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium text-gray-700 border border-gray-100 hover:border-accent hover:text-accent transition-colors cursor-default">
+                                    <i data-lucide="shield-check" class="w-4 h-4 text-accent"></i> Limpador universal
+                                </span>
+                                <span class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium text-gray-700 border border-gray-100 hover:border-accent hover:text-accent transition-colors cursor-default">
+                                    <i data-lucide="waves" class="w-4 h-4 text-accent"></i> Lava roupas líquido
+                                </span>
+                                <span class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium text-gray-700 border border-gray-100 hover:border-accent hover:text-accent transition-colors cursor-default">
+                                    <i data-lucide="sun" class="w-4 h-4 text-accent"></i> Alvejante sem cloro
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Linha Industrial -->
+                    <div class="border border-gray-200 rounded-2xl overflow-hidden hover:shadow-lg transition-shadow bg-gray-50/50" data-aos="flip-right" data-aos-delay="200">
+                        <div class="bg-primary p-6 text-white flex items-center gap-4">
+                            <i data-lucide="factory" class="w-8 h-8 text-accent"></i>
+                            <h3 class="text-2xl font-semibold">Linha Industrial</h3>
+                        </div>
+                        <div class="p-8 bg-white/60 backdrop-blur-sm">
+                            <div class="flex flex-wrap gap-3">
+                                <span class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium text-gray-700 border border-gray-100 hover:border-accent hover:text-accent transition-colors cursor-default">
+                                    <i data-lucide="flame" class="w-4 h-4 text-accent"></i> Soda caústica 99%
+                                </span>
+                                <span class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium text-gray-700 border border-gray-100 hover:border-accent hover:text-accent transition-colors cursor-default">
+                                    <i data-lucide="zap" class="w-4 h-4 text-accent"></i> Desincrustantes ácidos e alcalinos
+                                </span>
+                                <span class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium text-gray-700 border border-gray-100 hover:border-accent hover:text-accent transition-colors cursor-default">
+                                    <i data-lucide="car" class="w-4 h-4 text-accent"></i> Detergente automotivo
+                                </span>
+                                <span class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium text-gray-700 border border-gray-100 hover:border-accent hover:text-accent transition-colors cursor-default">
+                                    <i data-lucide="layers" class="w-4 h-4 text-accent"></i> Detergente concentrado
+                                </span>
+                                <span class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium text-gray-700 border border-gray-100 hover:border-accent hover:text-accent transition-colors cursor-default">
+                                    <i data-lucide="circle-dashed" class="w-4 h-4 text-accent"></i> Limpa pneu
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato Section -->
+        <section id="contato" class="relative py-20 bg-gray-50 bg-[url('./contato-bg.png')] bg-cover bg-center bg-fixed">
+            <div class="absolute inset-0 bg-white/85 backdrop-blur-[2px]" aria-hidden="true"></div>
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="text-center mb-16" data-aos="fade-down">
+                    <h2 class="text-3xl lg:text-4xl font-bold text-primary mb-4">Entre em Contato</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">Estamos prontos para atender você com agilidade e eficiência.</p>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-12">
+                    <div class="space-y-8" data-aos="fade-right">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary shrink-0">
+                                <i data-lucide="map-pin" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-gray-900 mb-1">Endereço</h3>
+                                <p class="text-gray-600">Avenida Rio Branco 2585<br>Bairro Jardim Jorge Teixeira<br>Ariquemes / RO</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary shrink-0">
+                                <i data-lucide="phone" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-gray-900 mb-1">Telefones</h3>
+                                <p class="text-gray-600">
+                                    <a href="https://wa.me/5569999393504" class="hover:text-primary transition-colors">(69) 9 9939-3504</a><br>
+                                    <a href="https://wa.me/5569993450186" class="hover:text-primary transition-colors">(69) 9 9345-0186</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary shrink-0">
+                                <i data-lucide="mail" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-gray-900 mb-1">E-mail</h3>
+                                <p class="text-gray-600">
+                                    <a href="mailto:krdistribuidora6@gmail.com" class="hover:text-primary transition-colors">krdistribuidora6@gmail.com</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary shrink-0">
+                                <i data-lucide="clock" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-gray-900 mb-1">Horário de Funcionamento</h3>
+                                <p class="text-gray-600">Segunda a Sexta: 08:00 às 12:00 / 14:00 às 18:00<br>Sábado: 08:00 às 12:00</p>
+                            </div>
+                        </div>
+
+                        <div class="pt-6">
+                            <h3 class="font-semibold text-lg text-gray-900 mb-4">Redes Sociais</h3>
+                            <div class="flex gap-4">
+                                <a href="https://www.instagram.com/krdistribuidoraro?igsh=ZXdtazhsOHVjaTR5" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-primary/10 text-primary hover:bg-primary hover:text-white rounded-full flex items-center justify-center transition-colors">
+                                    <i data-lucide="instagram" class="w-5 h-5"></i>
+                                </a>
+                                <a href="https://www.facebook.com/share/1CbbZ8hnzD/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-primary/10 text-primary hover:bg-primary hover:text-white rounded-full flex items-center justify-center transition-colors">
+                                    <i data-lucide="facebook" class="w-5 h-5"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mapa -->
+                    <div class="h-full min-h-[400px] rounded-2xl overflow-hidden border border-gray-200 shadow-sm" data-aos="zoom-in" data-aos-delay="200">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3909.1173268804825!2d-63.0374187!3d-9.9142857!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x922b9347d483b8bd%3A0x6b6d2140bb0f88cb!2sAriquemes%2C%20RO!5e0!3m2!1spt-BR!2sbr!4v1715000000000!5m2!1spt-BR!2sbr" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Botão WhatsApp Flutuante Fixo -->
+    <a href="https://wa.me/5569999393504" target="_blank" rel="noopener noreferrer" class="whatsapp-float bg-accent hover:bg-accent-light text-white p-4 rounded-full shadow-[0_4px_20px_rgba(34,197,94,0.5)] hover:shadow-[0_4px_25px_rgba(34,197,94,0.8)] transition-all duration-300 transform hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 z-50 flex items-center justify-center group" aria-label="Fale conosco no WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle group-hover:scale-110 transition-transform duration-300"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+    </a>
+
+    <!-- AOS JS for Animations -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Inicializa os ícones Lucide
+        lucide.createIcons();
+
+        // Inicializa animações de Scroll (AOS)
+        AOS.init({
+            duration: 800,
+            once: true, // Anima apenas uma vez ao rolar para baixo
+            offset: 100, // Inicia a animação um pouco antes de aparecer totalmente
+        });
+    </script>
+</body>
+</html>
