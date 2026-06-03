@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demonstração de Vitrine — KR Distribuidora</title>
+
+    <link rel="icon" type="image/png" href="./logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#002855',
+                            light: '#003F88',
+                            dark: '#001833',
+                            foreground: '#ffffff'
+                        },
+                        accent: {
+                            DEFAULT: '#22c55e',
+                            light: '#4ade80',
+                            dark: '#16a34a',
+                            foreground: '#ffffff'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            height: 100%;
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+    <!-- Header Fixo (80px) -->
+    <header class="fixed top-0 w-full bg-white/85 backdrop-blur-md shadow-sm border-b border-gray-100/50 z-50 h-20">
+        <div class="container mx-auto px-6 h-full flex justify-between items-center">
+            <a href="index.html" class="flex items-center h-full py-2 transform hover:scale-105 transition-transform">
+                <img src="./logo.png" alt="Logo KR Distribuidora" class="h-12 w-auto object-contain" onerror="this.outerHTML='<span class=\'text-2xl font-bold text-primary\'>KR Distribuidora</span>'">
+            </a>
+
+            <nav class="hidden md:flex gap-8">
+                <a href="index.html#sobre" class="text-primary hover:text-accent font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary rounded px-2 py-1">Sobre Nós</a>
+                <a href="index.html#produtos" class="text-primary hover:text-accent font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary rounded px-2 py-1">Produtos</a>
+                <a href="index.html#contato" class="text-primary hover:text-accent font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary rounded px-2 py-1">Contato</a>
+                <a href="vitrine.html" class="text-accent font-semibold border-b-2 border-accent pb-0.5">Vitrine</a>
+            </nav>
+
+            <a href="https://wa.me/5569999393504" target="_blank" rel="noopener noreferrer" class="hidden md:flex items-center gap-2 bg-primary text-white px-6 py-2 rounded-full font-medium transition-all duration-300 hover:bg-primary-light hover:shadow-[0_0_15px_rgba(0,40,85,0.4)] transform hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+                Fale Conosco
+            </a>
+        </div>
+    </header>
+
+    <!-- iframe Vitrine — ocupa o restante: 100vh - 80px (header) -->
+    <iframe
+        id="vitrine-iframe"
+        src="https://vkprodutosquimicos.egestor.com.br/vitrine/"
+        style="position: fixed; top: 80px; left: 0; width: 100%; border: none;"
+    ></iframe>
+
+    <script>
+        lucide.createIcons();
+
+        function resizeIframe() {
+            const iframe = document.getElementById('vitrine-iframe');
+            iframe.style.height = (window.innerHeight - 80) + 'px';
+        }
+
+        resizeIframe();
+        window.addEventListener('resize', resizeIframe);
+    </script>
+</body>
+</html>
